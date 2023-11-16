@@ -25,6 +25,6 @@ A higher-level task though is sort out the following;
 * What feature of the modern language and toolkits should be added to Boa to enhance its usefulness (like adding drag-and-drop) as tool as well as improve its internal operation.
 
 ## In Closing.
-The refurbishment of Boa Constructor is a part-time activity for me and I am an amateur programmer so this is going to take a while. I'd be happy to hear from anyone with ideas or who might be able to help. By the way, this is my first and only large (well, I think its large) scale development project. Any help on how to run it would good too.
+The refurbishment of Boa Constructor is a part-time activity for me and I am an amateur programmer so this is going to take a while. I'd be happy to hear from anyone with ideas or who might be able to help. By the way, this is my first and only large (well, I think its large) scale development project. Any help on how to run it would be good too.
 
 
