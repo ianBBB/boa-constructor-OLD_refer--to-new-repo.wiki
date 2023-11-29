@@ -13,6 +13,7 @@ This project is a refurbishment project to update Boa Constructor so it will ope
 The aim of the first stage of the project is to restore basic functionality, such as;
 * to be able to get the program to start without errors.
 * open, edit and save files.
+* create basic GUI applcations
 * run applications
 * debug applications
 
