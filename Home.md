@@ -23,7 +23,7 @@ The next phase is to get all the graphic elements of the GUI builder working. Se
 
 ### NEXT : Get this version of Boa Constructor operational in a Win11/P3.12/wxP4.2.1 combination
 
-Other higher-level tasks are sort out the following;
+Other higher-level tasks to sort out include the following;
 * What parts of Boa Constructor are old and out-of-date and should be removed (eg I am reliably informed that Zope, although still in active service, should go)
 * What feature of the modern language and toolkits should be added to Boa to enhance its usefulness (like adding drag-and-drop) as tool as well as improve its internal operation.
 
